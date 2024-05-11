@@ -1,4 +1,4 @@
-Default Config:
+## Default Config:
 ```
 pinatas:
   example:
@@ -24,3 +24,23 @@ What does each setting do?
 - `rewards` Is the list of rewards that should be given when the Piñata is killed. This uses EvenMoreFish's RewardType system.
 
 You can add more Piñatas just like you would fish in the EvenMoreFish plugin. Any missing values will use the default config.
+
+## Hooking into EvenMoreFish:
+
+To hook into EvenMoreFish, the plugin provides a custom RewardType that you can use.
+
+Here is an example fish:
+```
+    Example Pinata:
+      item:
+        material: air
+      catch-event:
+        - "PINATA:example"
+```
+Setting the material to air will remove the actual fish, and using the catch-event to spawn the Piñata will give the illusion that you caught the piñata itself.
+
+This does have a limitation, in that the piñata will spawn at the hook's location instead of being reeled in like a normal fish. This is a limitation of the catch-event system, however it is the simplest way of doing things.
+
+## Admin Command
+
+To spawn a piñata using a command, you can use `/emfaddons pinata [name]` (Requires the `emfaddons.command.pinata` Permission). This will spawn a piñata at your exact location, and is helpful for testing them before adding them to the fish.yml file.
