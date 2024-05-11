@@ -22,3 +22,5 @@ What does each setting do?
 - `glow-color` If the Piñata is glowing, which color should it be?
 - `silent` Controls whether the Piñata makes noise or not.
 - `rewards` Is the list of rewards that should be given when the Piñata is killed. This uses EvenMoreFish's RewardType system.
+
+You can add more Piñatas just like you would fish in the EvenMoreFish plugin. Any missing values will use the default config.
