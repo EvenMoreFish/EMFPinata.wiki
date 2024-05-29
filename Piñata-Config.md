@@ -43,4 +43,4 @@ This does have a limitation, in that the piñata will spawn at the hook's locati
 
 ## Admin Command
 
-To spawn a piñata using a command, you can use `/emfaddons pinata [name]` (Requires the `emfaddons.command.pinata` Permission). This will spawn a piñata at your exact location, and is helpful for testing them before adding them to the fish.yml file.
+To spawn a piñata using a command, you can use `/emfpinata pinata [name]` (Requires the `emfpinata.command.pinata` Permission). This will spawn a piñata at your exact location, and is helpful for testing them before adding them to the fish.yml file.
