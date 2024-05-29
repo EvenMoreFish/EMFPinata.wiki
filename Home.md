@@ -1,1 +1,1 @@
-Welcome to the EMFAddons wiki!
+Welcome to the EMFPiñata wiki!
