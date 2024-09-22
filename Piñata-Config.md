@@ -8,6 +8,7 @@ pinatas:
     glowing: true
     glow-color: AQUA
     silent: true
+    has-awareness: true
     # Uses EvenMoreFish's RewardTypes (Like in the catch-event for example)
     rewards:
       - "ITEM:STONE,10"
@@ -21,6 +22,7 @@ What does each setting do?
 - `glowing` Should the Piñata glow?
 - `glow-color` If the Piñata is glowing, which color should it be?
 - `silent` Controls whether the Piñata makes noise or not.
+- `has-awarensss` Allows control over whether the Piñata can move by itself.
 - `rewards` Is the list of rewards that should be given when the Piñata is killed. This uses EvenMoreFish's RewardType system.
 
 You can add more Piñatas just like you would fish in the EvenMoreFish plugin. Any missing values will use the default config.
