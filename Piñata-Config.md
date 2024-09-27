@@ -26,6 +26,13 @@ What does each setting do?
 
 You can add more Piñatas just like you would fish in the EvenMoreFish plugin. Any missing values will use the default config.
 
+## Using custom mob plugins:
+
+Supported Plugins:
+- MythicMobs (`entity-type: mythicmob:SkeletonKing`)
+
+Please open an issue if you would like support for a mob plugin that is not on this list.
+
 ## Hooking into EvenMoreFish:
 
 To hook into EvenMoreFish, the plugin provides a custom RewardType that you can use.
