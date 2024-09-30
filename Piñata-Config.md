@@ -49,6 +49,10 @@ Setting the material to air will remove the actual fish, and using the catch-eve
 
 This does have a limitation, in that the piñata will spawn at the hook's location instead of being reeled in like a normal fish. This is a limitation of the catch-event system, however it is the simplest way of doing things.
 
+## Command
+
+To access the /emfpinata command, you require the `emfpinata.command` permission.
+
 ## Admin Command
 
-To spawn a piñata using a command, you can use `/emfpinata pinata [name]` (Requires the `emfpinata.command.pinata` Permission). This will spawn a piñata at your exact location, and is helpful for testing them before adding them to the fish.yml file.
+To spawn a piñata using a command, you can use `/emfpinata pinata [name]` (The pinata subcommand requires the `emfpinata.command.pinata` permission). This will spawn a piñata at your exact location, and is helpful for testing them before adding them to the fish.yml file.
