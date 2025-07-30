@@ -39,11 +39,13 @@ To hook into EvenMoreFish, the plugin provides a custom RewardType that you can 
 
 Here is an example fish:
 ```
-    Example Pinata:
-      item:
-        material: air
-      catch-event:
-        - "PINATA:example"
+fish:
+  Default_Pinata:
+    item:
+      raw-material: air
+      displayname: "<gray><bold>Default Piñata"
+    catch-event:
+      - "PINATA:default"
 ```
 Setting the material to air will remove the actual fish, and using the catch-event to spawn the Piñata will give the illusion that you caught the piñata itself.
 
