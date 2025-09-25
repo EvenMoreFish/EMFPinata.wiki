@@ -21,10 +21,11 @@ The Piñata ID is configured with the `id` key. This is the only required key, a
 The Piñata can be disabled with the `disabled` key. This will stop the plugin from loading this Piñata.
 
 ## Entity Type
-Entity types can be configured with the `entity-type` key. You can use any vanilla entity, or a custom mob plugin listed below:
+Entity types can be configured with the `entity-type` key. Valid configurations are listed below:
 
 | Plugin     | Example                       | Description                                       |
 |------------|-------------------------------|---------------------------------------------------|
+| None       | `llama`                       | Spawns a vanilla entity.                          |
 | MythicMobs | `mythic:SkeletonKing`         | Spawns a MythicMob entity.                        |
 
 ## Display Name
