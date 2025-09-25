@@ -1,3 +1,7 @@
-To access the /emfpinata command, you need the `emfpinata.command` permission.
+Below is a table of the plugin's commands:
 
-To spawn a piñata using a command, you can use `/emfpinata pinata [name]`. This will spawn a piñata at your exact location, and is helpful for testing them before adding them to your fish configs.
+| Command                 | Description                             | Permission          |
+|-------------------------|-----------------------------------------|---------------------|
+| `/emfpinata`            | This is the base command for the plugin | `emfpinata.command` |
+| `/emfpinata reload`     | Reloads the config files                | `emfpinata.command` |
+| `emfpinata pinata [id]` | Spawns a piñata with the specified id   | `emfpinata.command` |
