@@ -14,35 +14,40 @@ rewards:
   - "ITEM:DIAMOND,5"
 ```
 
+## ID
+The Piñata ID is configured with the `id` key. This is the only required key, and will be used to identify the Piñata in the command and reward type.
+
+## Disabled
+The Piñata can be disabled with the `disabled` key. This will stop the plugin from loading this Piñata.
+
 ## Entity Type
-Entity types can be configured using the `entity-type` key. You can use any vanilla entity, or a custom mob plugin listed below:
+Entity types can be configured with the `entity-type` key. You can use any vanilla entity, or a custom mob plugin listed below:
 
 | Plugin     | Example                       | Description                                       |
 |------------|-------------------------------|---------------------------------------------------|
 | MythicMobs | `mythic:SkeletonKing`         | Spawns a MythicMob entity.                        |
 
 ## Display Name
-The Pinata's display name is configured using the `display-name` key. This can be anything, and supports [MiniMessage](https://docs.advntr.dev/minimessage/format.html) formatting.
+The Piñata's display name is configured with the `display-name` key. This can be anything, and supports [MiniMessage](https://docs.advntr.dev/minimessage/format.html) formatting.
 
 ## Health
-The Pinata's health is configured using the `health` key. This can make your Pinatas more difficult to kill.
+The Piñata's health is configured with the `health` key. This can make your Piñatas more difficult to kill.
 
 ## Glowing
-The Pinata can be set to glowing with the `glowing` key. This will apply a white glowing outline around the entity.
+The Piñata can be set to glowing with the `glowing` key. This will apply a white glowing outline around the entity.
 
 This color can be changed from white with the `glow-color` key, and supports the following colors:
 AQUA, BLACK, BLUE, DARK_AQUA, DARK_BLUE, DARK_GRAY, DARK_GREEN, DARK_PURPLE, DARK_RED, GOLD, GRAY, GREEN, LIGHT_PURPLE, RED, WHITE, YELLOW
 
 ## Silent
-The Pinata can be made silent with the `silent` key. This will stop the entity from making any sounds.
+The Piñata can be made silent with the `silent` key. This will stop the entity from making any sounds.
 
 ## Awareness
-The Pinata can have its awareness removed with the `has-awareness` key. This will prevent the entity from wandering around.
+The Piñata can have its awareness removed with the `has-awareness` key. This will prevent the entity from wandering around.
 
 ## Rewards
-The Pinata can be assigned rewards using the `rewards` key. For valid rewards, see the EvenMoreFish wiki:
+The Piñata can be assigned rewards using the `rewards` key. For valid rewards, see the EvenMoreFish wiki:
 https://evenmorefish.github.io/EvenMoreFish/docs/configuration/reward-types
-- `rewards` Is the list of rewards that should be given when the Piñata is killed. This uses EvenMoreFish's RewardType system.
 
 ## Hooking into EvenMoreFish:
 
