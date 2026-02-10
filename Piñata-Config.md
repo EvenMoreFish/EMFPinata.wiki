@@ -1,6 +1,8 @@
 # Piñata Config
 This page explains every possible pinata setting you can use.
 
+See the [example](https://github.com/EvenMoreFish/EMFPinata/blob/main/src/main/resources/pinatas/_example.yml) for a formatted yaml file.
+
 ## ID
 The Piñata ID is configured with the `id` key. This is the only required key, and will be used to identify the Piñata in the command and reward type.
 
