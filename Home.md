@@ -1,3 +1,1 @@
-Welcome to the EMFPiñata wiki!
-
-This is a temporary way to learn about the plugin before it's added to the official wiki website.
+This wiki is now part of the official [EvenMoreFish Wiki](https://evenmorefish.github.io/EvenMoreFish/docs/category/emfpi%C3%B1ata).
